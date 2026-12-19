@@ -16,7 +16,7 @@ titleTemplate: '%s'
 # /<slug>/2 のようなパスは静的アセットに存在せず404になるため、ハッシュルーター(/<slug>/#/2)で常にindex.htmlへ着地させる
 routerMode: hash
 # og:titleはSlidevがtitleから埋める。twitter:*はXがog:*で代替する。
-# og:descriptionはinfoからも埋まるが、Slidev 52.18はJSON.stringifyした値(引用符や\n入り)を出力するため明示している
+# og:descriptionはinfoからも埋まるが、Slidev 52.20時点ではJSON.stringifyした値(引用符や\n入り)を出力するため明示している
 # og-image.pngは`pnpm ogp {{slug}}`で1枚目から生成し、public/に置いてコミットしている
 seoMeta:
   ogDescription: "{{title}}"
