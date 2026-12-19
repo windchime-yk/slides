@@ -1,5 +1,6 @@
 {
-  // scripts/はNodeの型ストリッピングでそのまま実行するため、消せる型構文だけを許可する
+  // scripts/はNodeの型ストリッピングでそのまま実行するため、消せる型構文だけを許可する。
+  // skipLibCheckはcf/configの型定義がWorkersのランタイム型(AiModelsなど)を前提にしているため
   "compilerOptions": {
     "target": "esnext",
     "module": "nodenext",
@@ -8,7 +9,8 @@
     "allowImportingTsExtensions": true,
     "erasableSyntaxOnly": true,
     "verbatimModuleSyntax": true,
-    "types": ["node"]
+    "types": ["node"],
+    "skipLibCheck": true
   },
-  "include": ["scripts"]
+  "include": ["scripts", "cloudflare.config.ts"]
 }
