@@ -2,14 +2,14 @@
 name: Slide Template
 about: スライドの品質担保のためのTODOテンプレート
 title: "[Slide] ***"
-labels: ''
-assignees: ''
-
+labels: ""
+assignees: ""
 ---
 
 ## このスライドの目的・ゴール
 
 ## TODO
+
 - [ ] スライドのタイトルは目的に沿った内容になっているか
 - [ ] スライドのタイトルの下には参加するイベントの名前と日付が記載されているか
 - [ ] アジェンダはあるか

@@ -4,8 +4,9 @@ dist
 *.local
 .vite-inspect
 .wrangler
+# cfのBuild Outputや生成された型
+.cloudflare
 .remote-assets
 components.d.ts
 /slides/*/slides-export.pdf
-/slides/*/.ogp-tmp
 /slides/*/index.html

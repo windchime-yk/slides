@@ -1,11 +1,6 @@
-packages:
-  # all packages in direct subdirs of packages/
-  - 'slides/*'
+# デッキはルートのpackage.jsonだけで扱うため、ワークスペースのパッケージは持たない(pnpmの設定ファイルとしてのみ使う)
 allowBuilds:
   esbuild: true
   fsevents: true
   playwright-chromium: true
   workerd: true
-minimumReleaseAgeExclude:
-  - miniflare@5.20260730.0-alpha
-  - wrangler@4.117.0
