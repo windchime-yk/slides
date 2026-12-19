@@ -1,11 +1,8 @@
 ---
 slidev: true
-# trueにするとビルド時にPDF exportが走りchromiumが必要になる。
-# Cloudflare Workersのビルドイメージには共有ライブラリがなく起動できないため無効化している
-download: false
 title: DenoでIMEユーザー辞書を統一的に出力するツールを作った
 info: |
-  toranoana.deno #16で発表するLT資料です。
+  toranoana.deno #16で発表したLT資料です。
   bidという、IMEユーザー辞書を統一するプロジェクトについて話しています。
 # apply any unocss classes to the current slide
 class: text-center
@@ -20,17 +17,16 @@ transition: slide-left
 mdc: true
 # タイトルに " - Slidev" が付かないようにする
 titleTemplate: '%s'
-# OGP。og-image.pngは`pnpm ogp`で1枚目から生成し、public/に置いてコミットしている
+# /<slug>/2 のようなパスは静的アセットに存在せず404になるため、ハッシュルーター(/<slug>/#/2)で常にindex.htmlへ着地させる
+routerMode: hash
+# og:titleはSlidevがtitleから埋める。twitter:*はXがog:*で代替する。
+# og:descriptionはinfoからも埋まるが、Slidev 52.18はJSON.stringifyした値(引用符や\n入り)を出力するため明示している
+# og-image.pngは`pnpm ogp introduce-bid`で1枚目から生成し、public/に置いてコミットしている
 seoMeta:
-  ogTitle: DenoでIMEユーザー辞書を統一的に出力するツールを作った
   ogDescription: 'toranoana.deno #16で発表したLT資料。bidという、IMEユーザー辞書を統一するプロジェクトについて話しています。'
   ogImage: https://slides.whyk.dev/introduce-bid/og-image.png
   ogUrl: https://slides.whyk.dev/introduce-bid/
   twitterCard: summary_large_image
-  twitterTitle: DenoでIMEユーザー辞書を統一的に出力するツールを作った
-  twitterDescription: 'toranoana.deno #16で発表したLT資料。bidという、IMEユーザー辞書を統一するプロジェクトについて話しています。'
-  twitterImage: https://slides.whyk.dev/introduce-bid/og-image.png
-  twitterUrl: https://slides.whyk.dev/introduce-bid/
 ---
 
 # DenoでIMEユーザー辞書を統一的に出力するツールを作った

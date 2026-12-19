@@ -1,8 +1,5 @@
 ---
 slidev: true
-# trueにするとビルド時にPDF exportが走りchromiumが必要になる。
-# Cloudflare Workersのビルドイメージには共有ライブラリがなく起動できないため無効化している
-download: false
 # You can also start simply with 'default'
 theme: default
 # some information about your slides (markdown enabled)
@@ -20,17 +17,16 @@ transition: slide-left
 mdc: true
 # タイトルに " - Slidev" が付かないようにする
 titleTemplate: '%s'
-# OGP。og-image.pngは`pnpm ogp`で1枚目から生成し、public/に置いてコミットしている
+# /<slug>/2 のようなパスは静的アセットに存在せず404になるため、ハッシュルーター(/<slug>/#/2)で常にindex.htmlへ着地させる
+routerMode: hash
+# og:titleはSlidevがtitleから埋める。twitter:*はXがog:*で代替する。
+# og:descriptionはinfoからも埋まるが、Slidev 52.18はJSON.stringifyした値(引用符や\n入り)を出力するため明示している
+# og-image.pngは`pnpm ogp wdc2024-miror`で1枚目から生成し、public/に置いてコミットしている
 seoMeta:
-  ogTitle: WinterCG Runtime Keysについて
   ogDescription: Web Developer Conference 2024の1分LT枠で話したWinterCG Runtime Keysのミラースライドです。
   ogImage: https://slides.whyk.dev/wdc2024-miror/og-image.png
   ogUrl: https://slides.whyk.dev/wdc2024-miror/
   twitterCard: summary_large_image
-  twitterTitle: WinterCG Runtime Keysについて
-  twitterDescription: Web Developer Conference 2024の1分LT枠で話したWinterCG Runtime Keysのミラースライドです。
-  twitterImage: https://slides.whyk.dev/wdc2024-miror/og-image.png
-  twitterUrl: https://slides.whyk.dev/wdc2024-miror/
 ---
 
 # WinterCG Runtime Keysについて
